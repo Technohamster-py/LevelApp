@@ -1,0 +1,17 @@
+{
+  "base-class": "paladin",
+  "source": "TCE",
+  "replacement": [
+    {
+      "key": "",
+      "value": ""
+    }
+  ],
+  "addons": [
+    {
+      "type": "",
+      "name": "",
+      "description": ""
+    }
+  ]
+}

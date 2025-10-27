@@ -1,5 +1,6 @@
 {
   "name": "Paladin",
+  "source": "PHB",
   "hp": {
     "dice": 10,
     "average": 6,
