@@ -1,0 +1,78 @@
+{
+  "name": "Dragonborn",
+  "description": "<H1> HTML text <H1>",
+  "Ability": [
+    {
+      "name": "STR",
+      "increase": 2
+    },{
+      "name": "CHA",
+      "increase": 1
+    }
+  ],
+  "speed": [
+    {
+      "type": "walking",
+      "value": 30
+    }
+  ],
+  "traits": [
+    {
+      "name": "Draconic Ancestry",
+      "description": "You have draconic ancestry. Choose one type of dragon from the Draconic Ancestry table. Your breath weapon and damage resistance are determined by the dragon type, as shown in the table",
+      "choose": [
+        {
+          "name": "Black dragon",
+          "description": "Damage Type: Acid, Breath Weapon: 5 by 30 ft. line (Dex. save)"
+        },
+        {
+          "name": "Blue dragon",
+          "description": "Damage Type: Lightning, Breath Weapon: 5 by 30 ft. line (Dex. save)"
+        },
+        {
+          "name": "Brass dragon",
+          "description": "Damage Type: Fire, Breath Weapon: 5 by 30 ft. line (Dex. save)"
+        },
+        {
+          "name": "Bronze dragon",
+          "description": "Damage Type: Lightning, Breath Weapon: 5 by 30 ft. line (Dex. save)"
+        },
+        {
+          "name": "Copper dragon",
+          "description": "Damage Type: Acid, Breath Weapon: 5 by 30 ft. line (Dex. save)"
+        },
+        {
+          "name": "Gold dragon",
+          "description": "Damage Type: Fire, Breath Weapon: 15 ft. cone (Dex. save)"
+        },
+        {
+          "name": "Green dragon",
+          "description": "Damage Type: Poison, Breath Weapon: 15 ft. cone (Dex. save)"
+        },
+        {
+          "name": "Red dragon",
+          "description": "Damage Type: Fire, Breath Weapon: 15 ft. cone (Dex. save)"
+        },
+        {
+          "name": "Silver dragon",
+          "description": "Damage Type: Cold, Breath Weapon: 15 ft. cone (Dex. save)"
+        },
+        {
+          "name": "White dragon",
+          "description": "Damage Type: Cold, Breath Weapon: 15 ft. cone (Dex. save)"
+        }
+      ]
+    },{
+      "name": "Breath Weapon",
+      "description": "You can use your action to exhale\ndestructive energy. Your draconic ancestry determines\nthe size, shape, and damage type of the exhalation.\nWhen you use your breath weapon, each creature in\nthe area of the exhalation must make a saving throw, the\ntype of which is determined by your draconic ancestry.\nThe DC for this saving throw equals 8 + your Constitution\nmodifier + your proficiency bonus. A creature takes 2d6\ndamage on a failed save, and half as much damage on a\nsuccessful one. The damage increases to 3d6 at 6th level,\n4d6 at 11th level, and 5d6 at 16th level.\nAfter you use your breath weapon, you can’t use it again\nuntil you complete a short or long rest."
+    },{
+      "name": "Damage Resistance",
+      "description": "You have resistance to the dam-\nage type associated with your draconic ancestry."
+    }
+  ],
+  "subraces": [
+    {
+      "name": ""
+    }
+  ]
+}
